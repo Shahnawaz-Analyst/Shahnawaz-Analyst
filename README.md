@@ -44,27 +44,6 @@ An end-to-end business intelligence case study analyzing **472K+ web sessions** 
 
 ---
 
-### 2. ⏳ [E-Commerce Customer Cohort & RFM Segmentation Engine](https://github.com/Shahnawaz-Analyst) *(Releasing This Week)*
-* **Focus Area:** Customer Segmentation, Retention Dynamics, and Churn Risk Mitigation.
-* **Tech Stack:** MySQL (Window Functions, CTEs, B-Tree Indexing).
-* **Summary:** Built a normalized 5-table relational database (10k+ records) with optimized foreign key indexing, reducing query runtime by 35%. Wrote automated SQL scripts utilizing `NTILE` and `LAG` to segment customers into actionable RFM tiers (Champions, At-Risk, Loyalists) and measure Month-over-Month (MoM) revenue velocity.
-
----
-
-### 3. ⏳ [Exploratory Data Analysis & Transformation Pipeline](https://github.com/Shahnawaz-Analyst) *(Releasing Next Week)*
-* **Focus Area:** Automated ETL, Anomaly Detection, and Consumer Purchase Patterns.
-* **Tech Stack:** Python (Pandas, NumPy, Matplotlib).
-* **Summary:** Engineered modular Python processing scripts to clean and transform 50,000+ transactional records, handling missing values, deduplication, and anomaly isolation. Produced statistical visual distributions to analyze consumer purchasing behavior without manual spreadsheet overhead.
-
----
-
-### 4. ⏳ [Operational Data Management & Tracking Workflow](https://github.com/Shahnawaz-Analyst) *(Releasing Next Week)*
-* **Focus Area:** Operational Logistics, Data Standardization, and Executive Reporting.
-* **Tech Stack:** Advanced Microsoft Excel (Power Query, Lookup Matrices, MIS Templates).
-* **Summary:** Transformed decentralized, unstructured operational communications into structured tabular databases, maintaining 100% daily validation accuracy across dynamic ledger metrics for management visibility.
-
----
-
 ## 📜 Certifications & Professional Training
 
 * **Diploma in Data Analytics (6-Month Professional Program)** — *(ISO 9001:2015)*, EME Academy, Kolkata
