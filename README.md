@@ -24,9 +24,9 @@ Experienced in standardizing unstructured operational and clickstream data into 
 | Domain | Tools & Technologies | Key Capabilities |
 | :--- | :--- | :--- |
 | **Databases & Querying** | MySQL 8.0+, Relational Architecture | Schema Design (DDL/DML), Multi-Table `JOIN`s, Recursive CTEs, Window Functions (`NTILE`, `LAG`, `LEAD`, `ROW_NUMBER`), B-Tree Indexing & Query Tuning |
-| **Business Intelligence** | Power BI Desktop, Power Query | Relational Star Schemas, 1:* Unidirectional Relationships, DAX Measures (`CALCULATE`, `CROSSFILTER`, `DIVIDE`), Time Intelligence, Slicer Synchronization |
+| **Business Intelligence** | Power BI Desktop, Power Query | Relational Star Schemas, 1:* Unidirectional Relationships, DAX Measures (`CALCULATE`, `CROSSFILTER`, `DIVIDE`), Time Intelligence, Slicer Synchronization | Looker Studio |
 | **Programming & Data Science** | Python (Pandas, NumPy, Matplotlib) | Automated Ingestion, Data Cleansing, Outlier & Anomaly Detection, Exploratory Data Analysis (EDA), Statistical Visualizations |
-| **Spreadsheets & MIS** | Advanced Microsoft Excel | Power Query ETL, Dynamic Lookups (`XLOOKUP`, `INDEX/MATCH`), Pivot Tables, Data Validation Checks, Executive MIS Dashboarding |
+| **Spreadsheets & MIS** | Advanced Microsoft Excel | Power Query ETL, Dynamic Lookups (`XLOOKUP`, `INDEX/MATCH`), Pivot Tables, Data Validation Checks, Executive MIS Dashboarding | Google Sheets |
 | **Analytical Frameworks** | Quantitative Analytics | Full-Funnel Conversion (CVR), RFM Customer Segmentation, Cohort Retention Mapping, MoM Growth Tracking, Revenue Leakage Analysis |
 
 ---
